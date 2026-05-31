@@ -1,0 +1,13 @@
+.pytest_cache/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.venv-1/
+aarta/.pytest_cache/
+aarta/.venv/
+aarta/.venv-1/
+aarta/aarta.log
+aarta/benchmark_output/
+benchmark_output/
